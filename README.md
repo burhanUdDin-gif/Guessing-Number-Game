@@ -4,7 +4,7 @@ A simple browser-based number guessing game built with HTML, CSS, and JavaScript
 
 ## Live Demo
 
-[Play the game here](#) <!-- Replace # with your GitHub Pages link, e.g. https://YOUR-USERNAME.github.io/number-guessing-game/ -->
+[Play the game here](#) https://burhanuddin-gif.github.io/Guessing-Number-Game/
 
 ## Features
 
@@ -39,7 +39,7 @@ number-guessing-game/
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/number-guessing-game.git
+   git clone https://github.com/burhanUdDin-gif/Guessing-Number-Game
    ```
 2. Navigate into the project folder:
    ```bash
