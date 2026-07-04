@@ -12,15 +12,20 @@ document.getElementById('message').addEventListener('keydown', (event) => {
         processFunction()
     }
 })
+
+
 document.querySelector('.new-game-button').addEventListener('click', () => {
     cleanScreen();
 })
+
+
 function processFunction() {
     const inputTag = Number(document.getElementById('message').value);
     if(document.getElementById('message').value.trim() === '' || isNaN(inputTag) || inputTag < 1 || inputTag > 100) {
         document.querySelector('.feedback-message').innerHTML = 'Please enter a valid number between 1 and 100.';
         return;
     }
+
     attemtLeft--;
     let bestRange = ++attemptmade;
     
@@ -31,6 +36,8 @@ function processFunction() {
         document.getElementById('message').disabled = true;
         return;
     }
+
+
     if(inputTag === randomValue) {
         document.querySelector('.feedback-message')
         .innerHTML = `Congrats You Won the Game Number is: ${inputTag}`;
@@ -55,6 +62,7 @@ function processFunction() {
 }
 
 function cleanScreen() {
+
     randomValue = Math.floor(Math.random() * 101);
     attemtLeft = 10;
     attemptmade = 0;
@@ -63,4 +71,5 @@ function cleanScreen() {
     document.querySelector('.attemp-result-js').innerHTML = 0;
     document.querySelector('.feedback-message').innerHTML = ''
     document.getElementById('message').disabled = false;
+    
 }
