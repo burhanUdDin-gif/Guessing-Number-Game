@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <span class="deco-mark mark-1">?</span>
+        <span class="deco-mark mark-2">?</span>
+        <span class="deco-mark mark-3">?</span>
+        <span class="deco-mark mark-4">?</span>
+        <div class="content">
+            <h1>Number Guessing Game</h1>
+            <p>I have picked a number between 1 to 100.</p>
+            <p>Can you guess it?</p>
+        </div>
+    </header>
+    <section>
+        <div class="input-div">
+            <label for="message">Enter Your Guess</label>
+            <div class="input-buttonpart">
+                <input id="message" type="text">
+                <button class="click-button">Guess</button>
+            </div>
+            <div class="design-part">
+                <p class="print-message">Make a guess to start the game!</p>
+                <p class="feedback-message"></p>
+                <p class="empty-space"></p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="result-structure">
+            <div class="attempt">
+                <i class="fa-solid fa-trophy trophy"></i>
+                <p class="attempt-message">
+                    Attempt
+                </p>
+                <p class="attemp-result-js">0</p>
+            </div>
+            <div class="best-score">
+                <i class="fa-solid fa-hashtag hash"></i>
+                <p class="score-message">
+                    Best Score
+                </p>
+                <p class="score-result-js">-</p>
+            </div>
+            <div class="range">
+                <i class="fa-solid fa-star star"></i>
+                <p class="range-message">
+                    Range
+                </p>
+                <p class="range-js">1-100</p>
+            </div>
+
+        </div>
+    </section>
+    <div class="button-div">
+        <button class="new-game-button"><i class="fa-solid fa-arrows-rotate"></i> New Game</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

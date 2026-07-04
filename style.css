@@ -1,0 +1,163 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 40px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #7c5cff, #3f2fcf);
+    border-radius: 16px;
+    text-align: center;
+    color: white;
+}
+
+.deco-mark{
+    position: absolute;
+    font-size: 120px;
+    font-weight: 700;
+    color: white;
+    opacity: 0.15;
+    user-select: none;
+    pointer-events: none;
+}
+
+.mark-1 { 
+    bottom: 10px;   
+    left: 5%;   
+    transform: rotate(-15deg); 
+}
+.mark-2 { 
+    top: 40px;   
+    right: 8%;  
+    transform: rotate(10deg); font-size: 150px; 
+}
+.mark-3 { 
+    bottom: -20px; 
+    right: 20%; 
+    transform: rotate(-8deg); font-size: 90px; 
+}
+.mark-4{
+    top: 0px;
+    left: 20%;
+    transform: rotate(-9deg);
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+}
+.content h1{
+    padding: 10px;
+    font-size: 40px;
+}
+.input-div{
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px 25px;
+    font-size: 20px;
+}
+.input-div label{
+    margin-bottom: 12px;
+    font-weight: 600;
+    color: #4231db;
+}
+.input-buttonpart{
+    display: flex;
+    padding-bottom: 25px;
+    gap: 10px;
+}
+.input-buttonpart input{
+    padding: 15px 130px;
+    border-radius: 14px;
+    border: 1px solid gray;
+    font-size: 18px;
+    text-align: center;
+
+}
+
+.input-buttonpart button{
+    padding: 12px 25px;
+    border-radius: 14px;
+    border: 1px solid #6140e5;
+    background-color: #7c5cff;
+    color: white;
+    font-size: 19px;
+    transition: 0.3s;
+}
+.input-buttonpart button:hover{
+    background-color: #6140e5;
+}
+.print-message,
+.feedback-message{
+    color: rgb(9, 0, 173);
+}
+.design-part {
+    padding: 20px 130px;
+    border-radius: 10px;
+    background-color: #e7e7e7d0;
+    color: white;
+    height: 100px;
+}
+.result-structure{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    /* padding: 25px; */
+}
+
+.attempt,
+.best-score,
+.range{
+    padding: 20px 50px;
+    gap: 10px;
+    font-size: 19px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #4231db;
+    border-radius: 16px;
+    background-color: #e7e7e7d0;
+}
+
+.trophy,
+.attemp-result-js {
+    color: #440080;
+}
+.hash,
+.score-result-js {
+    color: #3dd66b;
+}
+.star,
+.range-js{
+    color: #aeae1e;
+}
+
+.button-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 35px;
+}
+.new-game-button {
+    height: 50px;
+    width: 180px;
+    font-size: 17px;
+    color: #5f5f5f;
+    border-radius: 10px;
+    border: 1px solid #afafaf;
+    transition: 0.3s;
+}
